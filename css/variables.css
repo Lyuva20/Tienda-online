@@ -1,0 +1,21 @@
+:root{
+
+/*Colores principales*/
+
+--color-principal: #172234;
+--color-secundario: #C5A572;
+--color-fondo:  #D8E2F0;
+--color--bordes: #E5E7EB;
+--color-font: #FFFFFF;
+--color-boton:  #1F7AEC;
+--color-boton-hover: #1A68C9;
+--color-principal--blur: rgba(15, 23, 42, 0.6);
+
+
+/*Fuentes*/
+
+--fuente-titulo: "Playfair Display";
+--fuente-subtitulo: "Lato"
+
+
+}

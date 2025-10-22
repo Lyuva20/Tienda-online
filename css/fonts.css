@@ -1,0 +1,73 @@
+
+/* Playfair Display */
+
+@font-face {
+font-family: "Playfair Display";
+src: url(../assets/fonts/playfair_display/PlayfairDisplay-SemiBold.woff2), url(../assets/fonts/playfair_display/PlayfairDisplay-SemiBold.ttf);
+font-weight: 600;
+font-style: normal;
+font-display: swap;
+}
+
+@font-face {
+font-family: "Playfair Display";
+src: url(../assets/fonts/playfair_display/PlayfairDisplay-Bold.woff2), url(../assets/fonts/playfair_display/PlayfairDisplay-Bold.ttf);
+font-weight: 700;
+font-style: normal;
+font-display: swap;
+}
+
+@font-face {
+font-family: "Playfair Display";
+src: url(../assets/fonts/playfair_display/PlayfairDisplay-BoldItalic.woff2), url(../assets/fonts/playfair_display/PlayfairDisplay-BoldItalic.ttf);
+font-weight: 700;
+font-style: italic;
+font-display: swap;
+}
+
+
+@font-face {
+font-family: "Playfair Display";
+src: url(../assets/fonts/playfair_display/PlayfairDisplay-Italic.woff2), url(../assets/fonts/playfair_display/PlayfairDisplay-Italic.ttf);
+font-weight: 400;
+font-style: italic;
+font-display: swap;
+}
+
+/* ------------------------------------------------------------------------------------- */
+
+
+/* Lato */
+
+@font-face {
+font-family: "Lato";
+src: url(../assets/fonts/Lato/Lato-Light.woff), url(../assets/fonts/Lato/Lato-Light.ttf);
+font-weight: 300;
+font-style: normal;
+font-display: swap;
+}
+
+@font-face {
+font-family: "Lato";
+src: url(../assets/fonts/Lato/Lato-Regular.woff), url(../assets/fonts/Lato/Lato-Regular.ttf);
+font-weight: 400;
+font-style: normal;
+font-display: swap;
+}
+
+@font-face {
+font-family: "Lato";
+src: url(../assets/fonts/Lato/Lato-Italic.woff), url(../assets/fonts/Lato/Lato-Italic.ttf);
+font-weight: 400;
+font-style: italic;
+font-display: swap;
+}
+
+@font-face {
+font-family: "Lato";
+src: url(../assets/fonts/Lato/Lato-Bold.woff), url(../assets/fonts/Lato/Lato-Bold.ttf);
+font-weight: 700;
+font-style: normal;
+font-display: swap;
+}
+
